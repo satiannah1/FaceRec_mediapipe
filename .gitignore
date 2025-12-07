@@ -1,0 +1,39 @@
+# Dataset folders - DO NOT PUSH PERSONAL PHOTOS
+datasets/
+dataset_faces/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model files (if any)
+*.pkl
+*.h5
+*.pth
+
+# Media files
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
